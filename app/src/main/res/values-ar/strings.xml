@@ -80,11 +80,11 @@
     <string name="alert_mode_label">كيف ينبّهك CubePulse؟</string>
     <string name="alert_sound">صوت</string>
     <string name="alert_vibration">اهتزاز</string>
-    <string name="alert_flash">وميض الشاشة</string>
+    <string name="alert_flash">تنبيه الشاشة</string>
     <string name="alert_sound_desc">نغمة مدمجة هادئة</string>
     <string name="alert_vibration_desc">نمط اهتزاز واضح</string>
-    <string name="alert_flash_desc">نبض على حافة الشاشة، وليس ضوء الكاميرا أبداً</string>
-    <string name="alert_flash_note">تُستخدم طبقة عرض داخل التطبيق فقط. لا يطلب CubePulse صلاحيات الكاميرا أو الفلاش أبداً.</string>
+    <string name="alert_flash_desc">ضوء قوي بملء الشاشة وإطار متوهّج؛ دون فلاش الكاميرا</string>
+    <string name="alert_flash_note">ضوء داخل التطبيق المفتوح فقط؛ دون وصول إلى الكاميرا أو المصباح. يتكرر حتى الإيقاف أو انتهاء المهلة. يستبدل الوضع الثابت الأحمر والأزرق بالأبيض الدافئ.</string>
     <string name="alert_mode_selected_desc">التنبيه المحدد: %1$s</string>
 
     <!-- Completion -->
@@ -97,7 +97,7 @@
     <string name="completion_checkin_no_label">لا بأس — كرّر الجلسة أو تابع.</string>
     <string name="completion_repeat">تكرار الجلسة</string>
     <string name="completion_breakdown">انتهى الوقت. تركيز رائع.</string>
-    <string name="screen_flash_dismiss">انقر للإغلاق</string>
+    <string name="screen_flash_dismiss">إيقاف / إغلاق</string>
 
     <!-- Exit lock dialog -->
     <string name="exit_lock_title">قفل الخروج مفعّل</string>
@@ -128,9 +128,9 @@
     <string name="settings_debounce_value">%1$d مللي ثانية</string>
     <string name="settings_debounce_desc">الانتظار %1$d مللي ثانية قبل أن تغيّر الإيماءة المؤقّت. النطاق المسموح: 400–600 مللي ثانية.</string>
     <string name="settings_alerts">تنبيهات الانتهاء</string>
-    <string name="settings_photosensitivity">تقليل الوميض (توهّج ثابت)</string>
-    <string name="settings_photosensitivity_desc">يستبدل نبض وميض الشاشة بتوهّج هادئ ثابت على الحافة.</string>
-    <string name="settings_photosensitivity_warning">تحذير: قد يؤثر الضوء النابض على المصابين بالصرع الحسّي للضوء أو الصداع النصفي. فعّل هذا الخيار إذا كنت تفضّل عدم الوميض.</string>
+    <string name="settings_photosensitivity">توهّج ثابت قوي (دون نبض)</string>
+    <string name="settings_photosensitivity_desc">دون حركة أو تبديل ألوان. يصبح الأحمر والأزرق أبيض دافئاً. يظل الضوء قوياً؛ ليس ضماناً للسلامة.</string>
+    <string name="settings_photosensitivity_warning">تحذير: قد يسبب الضوء القوي أو النابض، وخاصة الأحمر والأزرق، نوبات صرع أو صداعاً نصفياً. اختر التوهّج الثابت أو نوع تنبيه آخر عند الحساسية. أوقف التنبيه فوراً إذا شعرت بانزعاج.</string>
     <string name="settings_exit_lock_note">قفل الخروج وحدود الكشك في أندرويد</string>
     <string name="settings_about">حول</string>
     <string name="settings_about_version">CubePulse %1$s · نسخة أولية تعمل دون اتصال</string>
@@ -142,5 +142,18 @@
     <string name="settings_stats_section">إحصاءات الجلسات</string>
     <string name="stats_finished">جلسات مكتملة</string>
     <string name="stats_checked_off">مهام منجزة</string>
-    <string name="version_label">v0.1.0-mvp</string>
+    <string name="version_label">v0.1.1</string>
+    <string name="screen_alert_title">تنبيه الشاشة</string>
+    <string name="screen_alert_pulse_active">نبض بملء الشاشة · إطار متوهّج</string>
+    <string name="screen_alert_steady_active">توهّج ثابت قوي · دون نبض</string>
+    <string name="settings_screen_alert_color">لون تنبيه الشاشة</string>
+    <string name="screen_alert_color_amber">كهرماني / برتقالي</string>
+    <string name="screen_alert_color_white">أبيض دافئ</string>
+    <string name="screen_alert_color_red_blue">أحمر / أزرق عالي التباين</string>
+    <string name="settings_screen_alert_boost">تعزيز السطوع مؤقتاً</string>
+    <string name="settings_screen_alert_boost_desc">سطوع أقصى اختياري لهذه النافذة فقط. يعود السطوع السابق وحالة إبقاء الشاشة مستيقظة عند الإيقاف أو انتهاء المهلة أو مغادرة التطبيق. لا يتغير سطوع النظام.</string>
+    <string name="settings_screen_alert_timeout">إيقاف تلقائي بعد</string>
+    <string name="screen_alert_until_stopped">حتى الإيقاف</string>
+    <string name="screen_alert_timeout_value">%1$d ث</string>
+    <string name="screen_alert_test">اختبار تنبيه الشاشة (ضوء قوي)</string>
 </resources>

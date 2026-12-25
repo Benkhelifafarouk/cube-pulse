@@ -13,11 +13,13 @@ enum class AlertMode(val storageKey: String) {
 
 data class AlertPreferences(
     val mode: AlertMode = AlertMode.SOUND,
-    /**
-     * Photosensitivity / eye-comfort control. When false, Screen-Flash still
-     * shows a calm static edge glow at completion but never pulses.
-     */
-    val pulseFlashAllowed: Boolean = true
+    /** When false, use steady high-glow with no animation or alternating colors. */
+    val pulseFlashAllowed: Boolean = true,
+    val screenAlertColor: ScreenAlertColor = ScreenAlertColor.AMBER,
+    /** Window-only boost, opt-in; never writes system brightness. */
+    val brightnessBoostEnabled: Boolean = false,
+    /** Zero means until stopped. Other values are normalized to supported caps. */
+    val screenAlertTimeoutSeconds: Int = ScreenAlertPattern.DEFAULT_TIMEOUT_SECONDS
 )
 
 data class AlertPlan(

@@ -80,11 +80,11 @@
     <string name="alert_mode_label">How should CubePulse alert you?</string>
     <string name="alert_sound">Sound</string>
     <string name="alert_vibration">Vibration</string>
-    <string name="alert_flash">Screen flash</string>
+    <string name="alert_flash">Screen-Alert</string>
     <string name="alert_sound_desc">Soft built-in chime</string>
     <string name="alert_vibration_desc">Clean haptic pattern</string>
-    <string name="alert_flash_desc">Screen-edge pulse, never the camera light</string>
-    <string name="alert_flash_note">Uses an in-app overlay only. CubePulse never requests camera or flashlight access.</string>
+    <string name="alert_flash_desc">Bold full-screen light and glowing frame; no camera flash</string>
+    <string name="alert_flash_note">Foreground in-app light only; no camera or flashlight access. Repeats until Stop or the timeout. Steady mode replaces Red/Blue with Warm White.</string>
     <string name="alert_mode_selected_desc">Selected alert: %1$s</string>
 
     <!-- Completion -->
@@ -97,7 +97,7 @@
     <string name="completion_checkin_no_label">No problem — repeat it or move on.</string>
     <string name="completion_repeat">Repeat session</string>
     <string name="completion_breakdown">Time is up. Great focus.</string>
-    <string name="screen_flash_dismiss">Tap to dismiss</string>
+    <string name="screen_flash_dismiss">STOP / DISMISS</string>
 
     <!-- Exit lock dialog -->
     <string name="exit_lock_title">Exit lock is active</string>
@@ -128,9 +128,9 @@
     <string name="settings_debounce_value">%1$d ms</string>
     <string name="settings_debounce_desc">Wait %1$d ms before a gesture changes the timer. Allowed range: 400–600 ms.</string>
     <string name="settings_alerts">Completion alerts</string>
-    <string name="settings_photosensitivity">Reduce flashing (static glow)</string>
-    <string name="settings_photosensitivity_desc">Replaces the Screen-Flash pulse with a calm static edge glow.</string>
-    <string name="settings_photosensitivity_warning">Warning: pulsing light may affect people with photosensitive epilepsy or migraine. Turn this on if you prefer no flashing.</string>
+    <string name="settings_photosensitivity">Steady High-Glow (no pulse)</string>
+    <string name="settings_photosensitivity_desc">No animation or color alternation. Red/Blue becomes Warm White. Still bright; not a guarantee of safety.</string>
+    <string name="settings_photosensitivity_warning">Warning: bright or pulsing light, especially Red/Blue, may trigger seizures or migraine. Choose Steady High-Glow or another alert mode if sensitive. Stop immediately if uncomfortable.</string>
     <string name="settings_exit_lock_note">Exit lock &amp; Android kiosk limits</string>
     <string name="settings_about">About</string>
     <string name="settings_about_version">CubePulse %1$s · offline-first MVP</string>
@@ -142,5 +142,18 @@
     <string name="settings_stats_section">Session stats</string>
     <string name="stats_finished">Sessions finished</string>
     <string name="stats_checked_off">Tasks checked off</string>
-    <string name="version_label">v0.1.0-mvp</string>
+    <string name="version_label">v0.1.1</string>
+    <string name="screen_alert_title">SCREEN ALERT</string>
+    <string name="screen_alert_pulse_active">Full-screen pulse · Glowing frame</string>
+    <string name="screen_alert_steady_active">Steady High-Glow · No pulse</string>
+    <string name="settings_screen_alert_color">Screen-Alert color</string>
+    <string name="screen_alert_color_amber">Amber / Orange</string>
+    <string name="screen_alert_color_white">Warm White</string>
+    <string name="screen_alert_color_red_blue">High-Contrast Red / Blue</string>
+    <string name="settings_screen_alert_boost">Temporary brightness boost</string>
+    <string name="settings_screen_alert_boost_desc">Opt-in maximum brightness for this window only. Previous brightness and keep-awake state restore on Stop, timeout or leaving the app. System brightness is never changed.</string>
+    <string name="settings_screen_alert_timeout">Stop automatically after</string>
+    <string name="screen_alert_until_stopped">Until stopped</string>
+    <string name="screen_alert_timeout_value">%1$d s</string>
+    <string name="screen_alert_test">Test Screen-Alert (bright light)</string>
 </resources>

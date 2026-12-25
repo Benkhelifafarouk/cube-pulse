@@ -17,6 +17,8 @@ import com.cubepulse.app.domain.GestureAction
 import com.cubepulse.app.domain.GestureConfig
 import com.cubepulse.app.domain.GestureRules
 import com.cubepulse.app.domain.GestureSettings
+import com.cubepulse.app.domain.ScreenAlertColor
+import com.cubepulse.app.domain.ScreenAlertPattern
 import com.cubepulse.app.domain.VisualTheme
 import java.io.IOException
 import kotlinx.coroutines.flow.Flow
@@ -47,6 +49,9 @@ class SettingsRepository(private val context: Context) {
         val POCKET_AUTO = booleanPreferencesKey("pocket_auto")
         val ALERT_MODE = stringPreferencesKey("alert_mode")
         val PULSE_FLASH = booleanPreferencesKey("pulse_flash_allowed")
+        val SCREEN_COLOR = stringPreferencesKey("screen_alert_color")
+        val SCREEN_BOOST = booleanPreferencesKey("screen_alert_brightness_boost")
+        val SCREEN_TIMEOUT = intPreferencesKey("screen_alert_timeout_seconds")
         val CHECK_IN = booleanPreferencesKey("check_in_enabled")
         val COMPLETED_SESSIONS = intPreferencesKey("completed_sessions")
         val CHECKED_OFF_SESSIONS = intPreferencesKey("checked_off_sessions")
@@ -97,7 +102,12 @@ class SettingsRepository(private val context: Context) {
             pocketAutoEnableOnStart = this[Keys.POCKET_AUTO] ?: defaults.pocketAutoEnableOnStart,
             alertPreferences = AlertPreferences(
                 mode = AlertMode.fromKey(this[Keys.ALERT_MODE]),
-                pulseFlashAllowed = this[Keys.PULSE_FLASH] ?: defaults.alertPreferences.pulseFlashAllowed
+                pulseFlashAllowed = this[Keys.PULSE_FLASH] ?: defaults.alertPreferences.pulseFlashAllowed,
+                screenAlertColor = ScreenAlertColor.fromKey(this[Keys.SCREEN_COLOR]),
+                brightnessBoostEnabled = this[Keys.SCREEN_BOOST] ?: false,
+                screenAlertTimeoutSeconds = ScreenAlertPattern.normalizeTimeout(
+                    this[Keys.SCREEN_TIMEOUT] ?: ScreenAlertPattern.DEFAULT_TIMEOUT_SECONDS
+                )
             ),
             checkInEnabled = this[Keys.CHECK_IN] ?: defaults.checkInEnabled,
             completedSessions = (this[Keys.COMPLETED_SESSIONS] ?: 0).coerceAtLeast(0),
@@ -125,6 +135,9 @@ class SettingsRepository(private val context: Context) {
         this[Keys.POCKET_AUTO] = settings.pocketAutoEnableOnStart
         this[Keys.ALERT_MODE] = settings.alertPreferences.mode.storageKey
         this[Keys.PULSE_FLASH] = settings.alertPreferences.pulseFlashAllowed
+        this[Keys.SCREEN_COLOR] = settings.alertPreferences.screenAlertColor.storageKey
+        this[Keys.SCREEN_BOOST] = settings.alertPreferences.brightnessBoostEnabled
+        this[Keys.SCREEN_TIMEOUT] = ScreenAlertPattern.normalizeTimeout(settings.alertPreferences.screenAlertTimeoutSeconds)
         this[Keys.CHECK_IN] = settings.checkInEnabled
         this[Keys.COMPLETED_SESSIONS] = settings.completedSessions.coerceAtLeast(0)
         this[Keys.CHECKED_OFF_SESSIONS] = settings.checkedOffSessions.coerceAtLeast(0)

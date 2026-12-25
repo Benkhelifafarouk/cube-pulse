@@ -80,11 +80,11 @@
     <string name="alert_mode_label">Wie soll CubePulse dich benachrichtigen?</string>
     <string name="alert_sound">Ton</string>
     <string name="alert_vibration">Vibration</string>
-    <string name="alert_flash">Bildschirmblitz</string>
+    <string name="alert_flash">Bildschirmalarm</string>
     <string name="alert_sound_desc">Sanfter integrierter Klang</string>
     <string name="alert_vibration_desc">Klare Vibrationsfolge</string>
-    <string name="alert_flash_desc">Impuls am Bildschirmrand, niemals die Kamera-Leuchte</string>
-    <string name="alert_flash_note">Nur als In-App-Overlay. CubePulse fordert niemals Kamera- oder Taschenlampenrechte an.</string>
+    <string name="alert_flash_desc">Helles Vollbild und leuchtender Rahmen; kein Kamerablitz</string>
+    <string name="alert_flash_note">Nur in der geöffneten App; kein Kamera- oder Taschenlampenzugriff. Wiederholt sich bis Stopp oder Zeitlimit. Dauerleuchten ersetzt Rot/Blau durch Warmweiß.</string>
     <string name="alert_mode_selected_desc">Ausgewählter Alarm: %1$s</string>
 
     <!-- Completion -->
@@ -97,7 +97,7 @@
     <string name="completion_checkin_no_label">Kein Problem — wiederhole sie oder mach weiter.</string>
     <string name="completion_repeat">Sitzung wiederholen</string>
     <string name="completion_breakdown">Die Zeit ist um. Stark fokussiert.</string>
-    <string name="screen_flash_dismiss">Zum Schließen tippen</string>
+    <string name="screen_flash_dismiss">STOPP / SCHLIESSEN</string>
 
     <!-- Exit lock dialog -->
     <string name="exit_lock_title">Beenden-Sperre ist aktiv</string>
@@ -128,9 +128,9 @@
     <string name="settings_debounce_value">%1$d ms</string>
     <string name="settings_debounce_desc">Wartet %1$d ms, bevor eine Geste den Timer ändert. Erlaubter Bereich: 400–600 ms.</string>
     <string name="settings_alerts">Abschluss-Alarme</string>
-    <string name="settings_photosensitivity">Blinken reduzieren (statisches Glühen)</string>
-    <string name="settings_photosensitivity_desc">Ersetzt den Bildschirmblitz durch ein ruhiges, statisches Randglühen.</string>
-    <string name="settings_photosensitivity_warning">Warnung: Pulsierendes Licht kann Menschen mit photosensitiver Epilepsie oder Migräne beeinträchtigen. Aktiviere dies, wenn du kein Blinken möchtest.</string>
+    <string name="settings_photosensitivity">Helles Dauerleuchten (kein Puls)</string>
+    <string name="settings_photosensitivity_desc">Keine Animation oder Farbwechsel. Rot/Blau wird Warmweiß. Weiterhin hell; keine Sicherheitsgarantie.</string>
+    <string name="settings_photosensitivity_warning">Warnung: Helles oder pulsierendes Licht, besonders Rot/Blau, kann Anfälle oder Migräne auslösen. Bei Empfindlichkeit Dauerleuchten oder eine andere Alarmart wählen. Bei Unwohlsein sofort stoppen.</string>
     <string name="settings_exit_lock_note">Beenden-Sperre &amp; Android-Kiosk-Grenzen</string>
     <string name="settings_about">Über</string>
     <string name="settings_about_version">CubePulse %1$s · Offline-First-MVP</string>
@@ -142,5 +142,18 @@
     <string name="settings_stats_section">Sitzungsstatistik</string>
     <string name="stats_finished">Abgeschlossene Sitzungen</string>
     <string name="stats_checked_off">Abgehakte Aufgaben</string>
-    <string name="version_label">v0.1.0-mvp</string>
+    <string name="version_label">v0.1.1</string>
+    <string name="screen_alert_title">BILDSCHIRMALARM</string>
+    <string name="screen_alert_pulse_active">Vollbild-Puls · Leuchtender Rahmen</string>
+    <string name="screen_alert_steady_active">Helles Dauerleuchten · Kein Puls</string>
+    <string name="settings_screen_alert_color">Farbe des Bildschirmalarms</string>
+    <string name="screen_alert_color_amber">Bernstein / Orange</string>
+    <string name="screen_alert_color_white">Warmweiß</string>
+    <string name="screen_alert_color_red_blue">Kontrastreiches Rot / Blau</string>
+    <string name="settings_screen_alert_boost">Helligkeit vorübergehend erhöhen</string>
+    <string name="settings_screen_alert_boost_desc">Optional maximale Helligkeit nur für dieses Fenster. Vorherige Helligkeit und Wachzustand werden bei Stopp, Zeitlimit oder Verlassen der App wiederhergestellt. Systemhelligkeit bleibt unverändert.</string>
+    <string name="settings_screen_alert_timeout">Automatisch stoppen nach</string>
+    <string name="screen_alert_until_stopped">Bis zum Stopp</string>
+    <string name="screen_alert_timeout_value">%1$d s</string>
+    <string name="screen_alert_test">Bildschirmalarm testen (helles Licht)</string>
 </resources>

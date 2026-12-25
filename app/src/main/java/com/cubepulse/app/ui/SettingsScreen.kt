@@ -2,6 +2,7 @@ package com.cubepulse.app.ui
 
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -34,6 +35,7 @@ import androidx.compose.material.icons.rounded.TouchApp
 import androidx.compose.material.icons.rounded.Translate
 import androidx.compose.material.icons.rounded.WarningAmber
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -78,6 +80,8 @@ import com.cubepulse.app.domain.AppSettings
 import com.cubepulse.app.domain.GestureAction
 import com.cubepulse.app.domain.GestureConfig
 import com.cubepulse.app.domain.GestureType
+import com.cubepulse.app.domain.ScreenAlertColor
+import com.cubepulse.app.domain.ScreenAlertPattern
 import com.cubepulse.app.domain.VisualTheme
 import com.cubepulse.app.ui.components.MiniThemePreview
 import com.cubepulse.app.ui.components.SectionCard
@@ -669,13 +673,58 @@ private fun AlertsSection(
                 viewModel.setPulseFlashAllowed(!reduceFlashing)
             }
         )
-        Spacer(Modifier.height(4.dp))
+        Spacer(Modifier.height(12.dp))
+        Text(stringResource(R.string.settings_screen_alert_color),
+            style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.onSurface)
+        ScreenAlertColor.entries.forEach { color ->
+            Surface(
+                selected = settings.alertPreferences.screenAlertColor == color,
+                onClick = { viewModel.setScreenAlertColor(color) },
+                modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
+                shape = RoundedCornerShape(12.dp),
+                color = MaterialTheme.colorScheme.surfaceContainerHigh
+            ) {
+                Row(Modifier.padding(horizontal = 12.dp, vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Text(stringResource(when (color) {
+                        ScreenAlertColor.AMBER -> R.string.screen_alert_color_amber
+                        ScreenAlertColor.WARM_WHITE -> R.string.screen_alert_color_white
+                        ScreenAlertColor.RED_BLUE -> R.string.screen_alert_color_red_blue
+                    }), modifier = Modifier.weight(1f), color = MaterialTheme.colorScheme.onSurface)
+                    RadioButton(selected = settings.alertPreferences.screenAlertColor == color, onClick = null)
+                }
+            }
+        }
+        Spacer(Modifier.height(10.dp))
+        SettingToggleRow(
+            icon = Icons.Rounded.LightMode,
+            title = stringResource(R.string.settings_screen_alert_boost),
+            description = stringResource(R.string.settings_screen_alert_boost_desc),
+            checked = settings.alertPreferences.brightnessBoostEnabled,
+            onCheckedChange = viewModel::setScreenAlertBrightnessBoost
+        )
+        Spacer(Modifier.height(10.dp))
+        Text(stringResource(R.string.settings_screen_alert_timeout),
+            style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.onSurface)
+        Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            ScreenAlertPattern.timeoutOptions.forEach { seconds ->
+                FilterChip(
+                    selected = settings.alertPreferences.screenAlertTimeoutSeconds == seconds,
+                    onClick = { viewModel.setScreenAlertTimeout(seconds) },
+                    label = { Text(if (seconds == 0) stringResource(R.string.screen_alert_until_stopped)
+                        else stringResource(R.string.screen_alert_timeout_value, seconds)) }
+                )
+            }
+        }
         Text(
             text = stringResource(R.string.alert_flash_note),
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             lineHeight = 17.sp
         )
+        Spacer(Modifier.height(12.dp))
+        OutlinedButton(onClick = viewModel::previewScreenAlert, modifier = Modifier.fillMaxWidth()) {
+            Text(stringResource(R.string.screen_alert_test), textAlign = androidx.compose.ui.text.style.TextAlign.Center)
+        }
     }
 }
 

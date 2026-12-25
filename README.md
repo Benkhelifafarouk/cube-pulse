@@ -2,7 +2,7 @@
 
 **A cube-inspired gesture timer and focus-session app — offline-first, permission-light, and built with Kotlin + Jetpack Compose + Material 3.**
 
-[![Version](https://img.shields.io/badge/version-v0.1.0--mvp-38BDF8?style=flat-square)](https://github.com/Benkhelifafarouk/cube-pulse/releases/tag/v0.1.0-mvp)
+[![Version](https://img.shields.io/badge/version-v0.1.1-38BDF8?style=flat-square)](https://github.com/Benkhelifafarouk/cube-pulse/releases/tag/v0.1.1)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Compose](https://img.shields.io/badge/Jetpack%20Compose-BOM%202024.09.03-4285F4?style=flat-square)](https://developer.android.com/jetpack/compose)
 [![Android](https://img.shields.io/badge/Android-8.0%2B%20(API%2026–34)-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com/)
@@ -14,12 +14,12 @@
 
 ---
 
-## Download v0.1.0-mvp
+## Download v0.1.1
 
 | Asset | Direct link |
 |---|---|
-| **APK** (debug-signed MVP build, Android 8.0+) | [`cube-pulse-v0.1.0-mvp.apk`](https://github.com/Benkhelifafarouk/cube-pulse/releases/download/v0.1.0-mvp/cube-pulse-v0.1.0-mvp.apk) |
-| **SHA-256 checksum** | [`cube-pulse-v0.1.0-mvp.apk.sha256`](https://github.com/Benkhelifafarouk/cube-pulse/releases/download/v0.1.0-mvp/cube-pulse-v0.1.0-mvp.apk.sha256) |
+| **APK** (debug-signed MVP build, Android 8.0+) | [`cube-pulse-v0.1.1.apk`](https://github.com/Benkhelifafarouk/cube-pulse/releases/download/v0.1.1/cube-pulse-v0.1.1.apk) |
+| **SHA-256 checksum** | [`cube-pulse-v0.1.1.apk.sha256`](https://github.com/Benkhelifafarouk/cube-pulse/releases/download/v0.1.1/cube-pulse-v0.1.1.apk.sha256) |
 
 The APK is signed with the standard Android debug key so it can be sideloaded directly. Enable *Install unknown apps* for your file manager/browser, then open the APK. It is not a Play Store release.
 
@@ -27,13 +27,13 @@ Verify the download before installing:
 
 ```bash
 # macOS / Linux — keep the .sha256 file beside the APK
-sha256sum -c cube-pulse-v0.1.0-mvp.apk.sha256
+sha256sum -c cube-pulse-v0.1.1.apk.sha256
 ```
 
 ```powershell
 # Windows PowerShell
-Get-FileHash .\cube-pulse-v0.1.0-mvp.apk -Algorithm SHA256
-# Compare with the value inside cube-pulse-v0.1.0-mvp.apk.sha256
+Get-FileHash .\cube-pulse-v0.1.1.apk -Algorithm SHA256
+# Compare with the value inside cube-pulse-v0.1.1.apk.sha256
 ```
 
 **Privacy at a glance:** no account, no ads, no analytics, no network access. The APK requests only `VIBRATE` (a normal install-time permission) for the optional completion haptic. There is **no** `INTERNET`, `CAMERA`, or `FLASHLIGHT` permission.
@@ -103,13 +103,26 @@ Choose one alert mode on the main screen or in Settings:
 |---|---|---|
 | **Sound** | Soft built-in two-note chime on the notification stream | No audio asset or network needed |
 | **Vibration** | Clean waveform (`130 / 90 / 130 / 90 / 260 ms`) with amplitude shaping where supported | Respects system silent mode; uses the normal `VIBRATE` permission |
-| **Screen flash** | Smooth amber screen-edge/background pulse overlay | **Never uses the camera flashlight.** No camera or flashlight permission is requested. |
+| **Screen-Alert** | Bold opaque full-screen pulse and a 20 dp glowing edge frame | **Never uses the camera flashlight.** No camera or flashlight permission is requested. |
 
-**Photosensitivity / eye-comfort:** Settings includes a warning and a **Reduce flashing (static glow)** toggle. When enabled, Screen-Flash still shows a calm static edge glow at completion but does not pulse. The flash overlay stops automatically after 12 seconds or when tapped/dismissed.
+### High-visibility Screen-Alert — new in v0.1.1
+
+Open **Settings → Alerts** and select **Screen-Alert**:
+
+- **Colors:** Amber/Orange (default), Warm White, or High-Contrast Red/Blue. Red/Blue alternates once per full 1.6-second cycle; Amber and White retain their color. The pulse rises, holds, falls and repeats without a fast strobe.
+- **Timeout:** 15 / 30 / 60 / 120 seconds, or **Until stopped**. The default is 30 seconds. The timeout continues across app backgrounding and Activity recreation while the process lives.
+- **Temporary brightness boost:** off by default, opt-in maximum brightness for the app window only. The exact previous window brightness (including Android's `-1` automatic sentinel) and keep-screen-on flag are restored on Stop, timeout, backgrounding or disposal/recreation. System brightness is never written; no extra permission is needed.
+- **Steady High-Glow:** no animation or color alternation. Red/Blue falls back to Warm White. Disabling system animations also forces this steady fallback. The light remains bright; this is not a guarantee of photosensitivity safety.
+- **Immediate Stop:** an always-visible, large **STOP / DISMISS** button and Back dismiss immediately with no exit fade. The completion/check-in dialog appears only after the light alert stops, never over it. Hidden timer gestures cannot alter the session during the alert.
+- **Test Screen-Alert:** explicit bright-light preview uses the same renderer, timeout and brightness lifecycle without counting a completed session.
+
+**Warning:** bright or pulsing light, especially Red/Blue, may trigger seizures or migraine. Use Steady High-Glow or Sound/Vibration if sensitive; stop immediately if uncomfortable. Warnings, controls and alert text are translated in English, German and Arabic (RTL).
+
+**Foreground only:** the alert does not wake the lock screen, create a background overlay or provide guaranteed alarms after process death. Normal theme dimming/warm tint stays unchanged underneath the opaque alert and reappears on dismissal.
 
 ### Localization & RTL
 
-- Full string parity across **English (`en`)**, **German (`de`)** and **Arabic (`ar`)** — 125 string keys in each locale.
+- Full string parity across **English (`en`)**, **German (`de`)** and **Arabic (`ar`)** — 138 string keys in each locale.
 - In-app language picker in Settings. Arabic switches the entire Compose tree to **RTL** via locale-wrapped context and `android:supportsRtl="true"`.
 - Android 13+ `localeConfig` metadata is included, and App Bundle language splitting is disabled so an in-app language switch always has all three locales available.
 
@@ -117,7 +130,7 @@ Choose one alert mode on the main screen or in Settings:
 
 ## Verification
 
-Phase 1 was verified with the following commands:
+The Screen-Alert upgrade was verified with the following commands:
 
 ```bash
 ./gradlew :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
@@ -125,7 +138,7 @@ Phase 1 was verified with the following commands:
 
 | Check | Result |
 |---|---|
-| `:app:testDebugUnitTest` | **78 tests, 0 failures, 0 errors** |
+| `:app:testDebugUnitTest` | **95 tests, 0 failures, 0 errors** |
 | `:app:lintDebug` | **0 issues** (no errors, no warnings) |
 | `:app:assembleDebug` | **BUILD SUCCESSFUL** — `app/build/outputs/apk/debug/app-debug.apk` |
 
@@ -136,7 +149,7 @@ Phase 1 was verified with the following commands:
 - **Gesture safety** — independent per-gesture config, debounce clamped to 400–600 ms, boundary confirmation, replacement by newer proposals, single consumption, Pocket Mode suppression (near, far, missing sensor fallback, double-tap exception), auto-enable rule, flip/shake detector state machines.
 - **Undo restoration** — idle, running and paused snapshots; remaining time preserved; running timer resumes correctly; rejected no-op changes; manual controls clear the snapshot.
 - **Exit Lock** — off by default, active only while running/paused, toggle/reset behavior, 1.5-second hold math, completion releases the lock, repeat re-arms the session toggle.
-- **Alerts** — one channel per mode, Screen-Flash pulse vs. static glow, storage keys, manifest guard against camera/flashlight/network permissions.
+- **Alerts** — one channel per mode; repeating pattern rise/hold/fall and cycle boundaries; Red/Blue cycling; bounded brightness; steady and system-animation-off fallbacks; timeout boundaries, unlimited timeout and invalid-value fallback; exact brightness/keep-awake restoration, repeated begin, idempotent restore and background/resume re-capture; storage keys and manifest permission guards.
 - **Localization parity** — exact key parity and placeholder parity for `en` / `de` / `ar`, non-blank translations, Arabic script check, locale config and RTL manifest flags, language tag fallback.
 - **Focus session rules** — task title sanitizing/limiting, check-in gating, check-in results.
 
@@ -169,7 +182,8 @@ app/src/main/java/com/cubepulse/app/
 │   ├── GestureDebouncer.kt          400–600 ms confirmation window
 │   ├── GestureDetectors.kt          FlipDetector + ShakeDetector
 │   ├── ExitLockPolicy.kt            Exit Lock active rule + hold-to-exit math
-│   ├── Alerts.kt                    AlertMode + AlertPlanner (channel selection)
+│   ├── Alerts.kt                    AlertMode + AlertPlanner + persisted light preferences
+│   ├── ScreenAlert.kt               Pattern/color/timeout rules + exact window restore state
 │   ├── RingThemeMath.kt             Spectrum/Amber progress depletion math
 │   ├── FocusSessionRules.kt         Task title and check-in rules
 │   └── AppSettings.kt               Settings + language models
@@ -178,7 +192,8 @@ app/src/main/java/com/cubepulse/app/
 │   ├── SettingsRepository.kt        Preferences DataStore, local-only
 │   └── CompletionAlertPlayer.kt     ToneGenerator chime + Vibrator waveform
 └── ui/
-    ├── CubePulseRoot.kt             Theme, navigation, snackbars, completion + Exit Lock dialogs, Screen-Flash overlay
+    ├── CubePulseRoot.kt             Theme, navigation, snackbars, completion + Exit Lock dialogs
+    ├── ScreenAlertOverlay.kt        High-visibility light renderer + lifecycle window brightness adapter
     ├── MainTimerScreen.kt           Timer screen, live theme switcher, gestures, focus card
     ├── SettingsScreen.kt            Appearance, language, gestures, alerts, stats, kiosk note, about
     ├── SensorGestureEffects.kt      Lifecycle-aware accelerometer/proximity bridge
@@ -209,12 +224,13 @@ cube-pulse/
 
 ---
 
-## Scope notes for v0.1.0-mvp
+## Scope notes for v0.1.1
 
 - This is a **Phase 1 MVP**. There is no cloud sync, account, widget, Wear OS app, or Play Store listing.
 - The timer runs against a monotonic clock while the app process is alive; a running timer is not restored after the process is killed by the system (settings, task label and stats are persisted).
 - Exit Lock cannot override the system Home/Recents gestures or force-stop; use Android Screen Pinning for OS-level protection and Device Owner provisioning for true kiosk mode.
 - The published APK is debug-signed for easy sideloading. A production release should use a private release keystore and a release build.
+- Unit tests and lint validate the pattern and restoration policy. No physical device or emulator was available for on-device brightness, lifecycle, or sensor testing; run the preview and background/rotation checks on your Android device before relying on it.
 
 ---
 

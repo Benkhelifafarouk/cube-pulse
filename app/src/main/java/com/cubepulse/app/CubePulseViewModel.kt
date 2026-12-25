@@ -10,6 +10,7 @@ import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import com.cubepulse.app.domain.AlertMode
 import com.cubepulse.app.domain.AlertPlanner
+import com.cubepulse.app.domain.AlertPreferences
 import com.cubepulse.app.domain.AppLanguage
 import com.cubepulse.app.domain.AppSettings
 import com.cubepulse.app.domain.CheckInResult
@@ -18,6 +19,8 @@ import com.cubepulse.app.domain.GestureConfig
 import com.cubepulse.app.domain.GestureDebouncer
 import com.cubepulse.app.domain.GestureRules
 import com.cubepulse.app.domain.GestureType
+import com.cubepulse.app.domain.ScreenAlertColor
+import com.cubepulse.app.domain.ScreenAlertPattern
 import com.cubepulse.app.domain.TimerDuration
 import com.cubepulse.app.domain.TimerEngine
 import com.cubepulse.app.domain.TimerState
@@ -47,7 +50,8 @@ data class CubePulseUiState(
     val showCompletion: Boolean = false,
     val showExitLockDialog: Boolean = false,
     val flashActive: Boolean = false,
-    val flashPulse: Boolean = true,
+    val flashPreferences: AlertPreferences = AlertPreferences(),
+    val flashStartedAt: Long = 0L,
     val proximityNear: Boolean = false,
     val hasProximitySensor: Boolean = false,
     val hasAccelerometer: Boolean = false,
@@ -160,6 +164,27 @@ class CubePulseViewModel(application: Application) : AndroidViewModel(applicatio
         }
     }
 
+    fun setScreenAlertColor(color: ScreenAlertColor) {
+        mutateSettings { it.copy(alertPreferences = it.alertPreferences.copy(screenAlertColor = color)) }
+    }
+
+    fun setScreenAlertBrightnessBoost(enabled: Boolean) {
+        mutateSettings { it.copy(alertPreferences = it.alertPreferences.copy(brightnessBoostEnabled = enabled)) }
+    }
+
+    fun setScreenAlertTimeout(seconds: Int) {
+        mutateSettings {
+            it.copy(alertPreferences = it.alertPreferences.copy(
+                screenAlertTimeoutSeconds = ScreenAlertPattern.normalizeTimeout(seconds)
+            ))
+        }
+    }
+
+    /** Explicit preview uses the same lifecycle and timeout without counting a session. */
+    fun previewScreenAlert() {
+        activateScreenAlert(_settings.value.alertPreferences.copy(mode = AlertMode.SCREEN_FLASH))
+    }
+
     fun setCheckInEnabled(enabled: Boolean) {
         _ui.update { it.copy(checkInEnabled = enabled) }
         mutateSettings { it.copy(checkInEnabled = enabled) }
@@ -258,6 +283,7 @@ class CubePulseViewModel(application: Application) : AndroidViewModel(applicatio
      * confirmation window before mutating the timer.
      */
     fun onGestureTriggered(type: GestureType) {
+        if (_ui.value.flashActive || _ui.value.showCompletion) return
         val currentSettings = _settings.value
         val config = currentSettings.gestureSettings.configFor(type)
         val accepted = GestureRules.shouldAccept(
@@ -366,9 +392,7 @@ class CubePulseViewModel(application: Application) : AndroidViewModel(applicatio
             it.copy(
                 timer = engine.state,
                 showCompletion = true,
-                checkInResult = null,
-                flashActive = plan.showScreenFlash,
-                flashPulse = plan.pulseFlash
+                checkInResult = null
             )
         }
         alertPlayer.play(plan)
@@ -379,10 +403,17 @@ class CubePulseViewModel(application: Application) : AndroidViewModel(applicatio
             )
         }
 
+        if (plan.showScreenFlash) activateScreenAlert(_settings.value.alertPreferences)
+    }
+
+    private fun activateScreenAlert(preferences: AlertPreferences) {
         flashJob?.cancel()
-        if (plan.showScreenFlash) {
-            flashJob = viewModelScope.launch {
-                delay(SCREEN_FLASH_MAX_MS)
+        cancelPendingGesture()
+        val startedAt = clock()
+        _ui.update { it.copy(flashActive = true, flashPreferences = preferences, flashStartedAt = startedAt) }
+        flashJob = ScreenAlertPattern.timeoutMillis(preferences.screenAlertTimeoutSeconds)?.let { timeout ->
+            viewModelScope.launch {
+                delay((timeout - (clock() - startedAt)).coerceAtLeast(0L))
                 _ui.update { it.copy(flashActive = false) }
             }
         }
@@ -497,7 +528,6 @@ class CubePulseViewModel(application: Application) : AndroidViewModel(applicatio
 
     companion object {
         private const val TICK_MS = 50L
-        private const val SCREEN_FLASH_MAX_MS = 12_000L
 
         fun factory(application: Application): ViewModelProvider.Factory = viewModelFactory {
             initializer { CubePulseViewModel(application) }
