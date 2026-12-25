@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Monochrome alpha mask for Android 13+ themed icons. The launcher tints all white pixels. -->
+    <path
+        android:fillColor="#26FFFFFF"
+        android:pathData="M54,23 L81,38 L54,53 L27,38 Z" />
+    <path
+        android:fillColor="#12FFFFFF"
+        android:pathData="M27,38 L54,53 L54,86 L27,71 Z" />
+    <path
+        android:fillColor="#1AFFFFFF"
+        android:pathData="M54,53 L81,38 L81,71 L54,86 Z" />
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,23 L81,38 L54,53 L27,38 Z M27,38 L27,71 L54,86 L81,71 L81,38 M54,53 L54,86"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.6" />
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M23.5,43 L28.5,43 M23.5,53 L28.5,53 M23.5,63 L28.5,63 M79.5,43 L84.5,43 M79.5,53 L84.5,53 M79.5,63 L84.5,63"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.8" />
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,35 A19,19 0 1,1 54,73 A19,19 0 1,1 54,35 Z"
+        android:strokeColor="#99FFFFFF"
+        android:strokeWidth="1.6" />
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M55.08,38.54 A15.5,15.5 0 0 1 69.46,52.92"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="5.4" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M69.46,55.08 A15.5,15.5 0 0 1 55.08,69.46"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="5.4" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M52.92,69.46 A15.5,15.5 0 0 1 38.54,55.08"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="5.4" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M38.54,52.92 A15.5,15.5 0 0 1 52.92,38.54"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="5.4" />
+
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,51.5 A2.5,2.5 0 1,1 54,56.5 A2.5,2.5 0 1,1 54,51.5 Z" />
+</vector>

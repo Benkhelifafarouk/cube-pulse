@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Isometric cube silhouette: three subtle faces -->
+    <path
+        android:fillColor="#142235"
+        android:pathData="M54,23 L81,38 L54,53 L27,38 Z"
+        android:strokeColor="#3E628C"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.0" />
+    <path
+        android:fillColor="#0B1420"
+        android:pathData="M27,38 L54,53 L54,86 L27,71 Z"
+        android:strokeColor="#2A4564"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.0" />
+    <path
+        android:fillColor="#0F1B2B"
+        android:pathData="M54,53 L81,38 L81,71 L54,86 Z"
+        android:strokeColor="#2A4564"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.0" />
+
+    <!-- Subtle 10 / 25 / 60 duration ticks, no cluttered numerals -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M23.5,43 L28.5,43 M23.5,53 L28.5,53 M23.5,63 L28.5,63 M79.5,43 L84.5,43 M79.5,53 L84.5,53 M79.5,63 L84.5,63"
+        android:strokeColor="#5B82AC"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.6" />
+
+    <!-- Dial backing -->
+    <path
+        android:fillColor="#05090F"
+        android:pathData="M54,35 A19,19 0 1,1 54,73 A19,19 0 1,1 54,35 Z"
+        android:strokeColor="#243B56"
+        android:strokeWidth="1.2" />
+
+    <!-- Multi-color progress arcs: amber, coral, blue, teal -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M55.08,38.54 A15.5,15.5 0 0 1 69.46,52.92"
+        android:strokeColor="#FFB020"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.8" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M69.46,55.08 A15.5,15.5 0 0 1 55.08,69.46"
+        android:strokeColor="#FF6B5E"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.8" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M52.92,69.46 A15.5,15.5 0 0 1 38.54,55.08"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.8" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M38.54,52.92 A15.5,15.5 0 0 1 52.92,38.54"
+        android:strokeColor="#2DD4BF"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.8" />
+
+    <!-- Inner pulse ring and center dot -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,44 A10,10 0 1,1 54,64 A10,10 0 1,1 54,44 Z"
+        android:strokeColor="#2B4564"
+        android:strokeWidth="1.0" />
+    <path
+        android:fillColor="#FFB020"
+        android:pathData="M54,51.5 A2.5,2.5 0 1,1 54,56.5 A2.5,2.5 0 1,1 54,51.5 Z" />
+</vector>

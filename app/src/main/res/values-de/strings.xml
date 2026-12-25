@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CubePulse</string>
+    <string name="app_tagline">Würfel-Timer &amp; Fokus</string>
+
+    <!-- Theme switcher -->
+    <string name="theme_switcher_label">Visuelles Theme</string>
+    <string name="theme_spectrum">Spektrum-Ring</string>
+    <string name="theme_spectrum_short">Spektrum</string>
+    <string name="theme_amber">Minimales Amber</string>
+    <string name="theme_amber_short">Amber</string>
+
+    <!-- Actions -->
+    <string name="action_back">Zurück</string>
+    <string name="action_open_settings">Einstellungen öffnen</string>
+    <string name="action_start">Starten</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Fortsetzen</string>
+    <string name="action_restart">Neu starten</string>
+    <string name="action_repeat">Wiederholen</string>
+    <string name="action_reset">Zurücksetzen</string>
+    <string name="action_undo">Rückgängig</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_done">Fertig</string>
+
+    <!-- Timer -->
+    <string name="timer_status_idle">Bereit</string>
+    <string name="timer_status_running">Fokus läuft</string>
+    <string name="timer_status_paused">Pausiert</string>
+    <string name="timer_status_completed">Fertig</string>
+    <string name="timer_ready_hint">Wähle eine Dauer und starte, wenn du bereit bist.</string>
+    <string name="timer_focusing_hint">Bleib dran. Drehen, schütteln oder doppeltippen zum Anpassen.</string>
+    <string name="timer_paused_hint">Pausiert. Setze fort, wenn du bereit bist.</string>
+    <string name="timer_completed_hint">Die Zeit ist um. Wiederhole die Sitzung oder genieße den Erfolg.</string>
+    <string name="badge_preset">Vorlage %1$d Min.</string>
+    <string name="badge_double">×2 · %1$d Min.</string>
+    <string name="badge_custom">%1$d Min.</string>
+    <string name="preset_chip_label">%1$d Min.</string>
+    <string name="double_chip">×2</string>
+    <string name="double_chip_desc">Aktuelle Dauer verdoppeln</string>
+    <string name="double_max_reached">Bereits beim Maximum von 120 Minuten.</string>
+    <string name="duration_changed_undo">Timer auf %1$s gesetzt · Rückgängig möglich</string>
+    <string name="undo_restored">Vorherige Dauer wiederhergestellt</string>
+    <string name="gesture_pending">Geste wird bestätigt…</string>
+    <string name="a11y_dial">Timer-Zifferblatt. Doppeltippen zum Wechseln oder Verdoppeln der Dauer.</string>
+
+    <!-- Gestures and Pocket mode -->
+    <string name="gestures_title">Würfel-Gesten</string>
+    <string name="gestures_subtitle">Drehen, schütteln oder doppeltippen, um die Dauer zu ändern</string>
+    <string name="gesture_flip">Drehen</string>
+    <string name="gesture_shake">Schütteln</string>
+    <string name="gesture_double_tap">Doppeltippen</string>
+    <string name="gesture_action_cycle">Vorlagen wechseln</string>
+    <string name="gesture_action_double">Dauer ×2</string>
+    <string name="gesture_disabled">Aus</string>
+    <string name="gesture_flip_desc">Telefon mit dem Display nach unten drehen</string>
+    <string name="gesture_shake_desc">Telefon kräftig schütteln</string>
+    <string name="gesture_double_tap_desc">Zweimal auf das Zifferblatt tippen</string>
+    <string name="pocket_mode">Taschenmodus</string>
+    <string name="pocket_mode_desc">Unterdrückt versehentliches Drehen und Schütteln, wenn das Telefon verdeckt ist.</string>
+    <string name="pocket_mode_auto">Beim Sitzungsstart automatisch aktivieren</string>
+    <string name="pocket_mode_auto_desc">Aktiviert den Taschenmodus, wenn eine neue Fokussitzung beginnt.</string>
+    <string name="pocket_covered">Verdeckt — Sensorgesten pausiert</string>
+    <string name="pocket_sensor_available">Näherungssensor erkannt</string>
+    <string name="pocket_sensor_missing">Kein Näherungssensor — Sensorgesten bleiben aus, solange der Taschenmodus aktiv ist</string>
+    <string name="sensor_gestures_unavailable">Sensorgesten sind auf diesem Gerät nicht verfügbar.</string>
+
+    <!-- Focus session -->
+    <string name="focus_section_title">Fokussitzung</string>
+    <string name="focus_task_label">Aufgabenbezeichnung</string>
+    <string name="focus_task_placeholder">Worauf konzentrierst du dich?</string>
+    <string name="focus_check_in">Abschluss-Check-in</string>
+    <string name="focus_check_in_desc">Fragt am Sitzungsende: „Hast du es geschafft?“</string>
+    <string name="focus_exit_lock">Beenden-Sperre</string>
+    <string name="focus_exit_lock_desc">Standardmäßig aus. Zum Beenden halten, solange eine Sitzung aktiv ist.</string>
+    <string name="focus_exit_lock_on">Beenden-Sperre aktiv. Sitzung abschließen oder zum Beenden halten.</string>
+    <string name="focus_stats">Abgeschlossen: %1$d · Abgehakt: %2$d</string>
+
+    <!-- Alerts -->
+    <string name="alert_mode_label">Wie soll CubePulse dich benachrichtigen?</string>
+    <string name="alert_sound">Ton</string>
+    <string name="alert_vibration">Vibration</string>
+    <string name="alert_flash">Bildschirmblitz</string>
+    <string name="alert_sound_desc">Sanfter integrierter Klang</string>
+    <string name="alert_vibration_desc">Klare Vibrationsfolge</string>
+    <string name="alert_flash_desc">Impuls am Bildschirmrand, niemals die Kamera-Leuchte</string>
+    <string name="alert_flash_note">Nur als In-App-Overlay. CubePulse fordert niemals Kamera- oder Taschenlampenrechte an.</string>
+    <string name="alert_mode_selected_desc">Ausgewählter Alarm: %1$s</string>
+
+    <!-- Completion -->
+    <string name="completion_title">Sitzung abgeschlossen</string>
+    <string name="completion_title_task">„%1$s“ abgeschlossen</string>
+    <string name="completion_checkin_question">Hast du diese Aufgabe erledigt?</string>
+    <string name="completion_checkin_yes">Ja, erledigt</string>
+    <string name="completion_checkin_no">Noch nicht</string>
+    <string name="completion_checkin_yes_label">Abgehakt. Gut gemacht.</string>
+    <string name="completion_checkin_no_label">Kein Problem — wiederhole sie oder mach weiter.</string>
+    <string name="completion_repeat">Sitzung wiederholen</string>
+    <string name="completion_breakdown">Die Zeit ist um. Stark fokussiert.</string>
+    <string name="screen_flash_dismiss">Zum Schließen tippen</string>
+
+    <!-- Exit lock dialog -->
+    <string name="exit_lock_title">Beenden-Sperre ist aktiv</string>
+    <string name="exit_lock_message">Schließe die Sitzung ab, um die Sperre zu lösen, oder halte die Schaltfläche unten gedrückt. Die Zurück-Taste ist die erste Bestätigung.</string>
+    <string name="exit_lock_hold_hint">Zum Beenden 1,5 Sekunden halten</string>
+    <string name="exit_lock_holding">Weiter halten…</string>
+    <string name="exit_lock_kiosk_note">Die Beenden-Sperre ist nur eine Hürde in der App. Für eine Sperre auf Betriebssystemebene nutze Android-Bildschirmfixierung (Einstellungen › Sicherheit › Bildschirmfixierung); echtes Kiosk-Locking erfordert den Gerätebesitzer-Modus (Device Owner) / ein vollständig verwaltetes Gerät.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_appearance">Darstellung</string>
+    <string name="settings_theme">Visuelles Theme</string>
+    <string name="settings_theme_spectrum_desc">Mehrfarbiges Segment-Zifferblatt auf tiefem Marineblau</string>
+    <string name="settings_theme_amber_desc">Rein schwarzes Zifferblatt mit schwindendem Amber-Bogen</string>
+    <string name="settings_eye_comfort">Augenkomfort</string>
+    <string name="settings_warm_tint">Warmer Nachtton</string>
+    <string name="settings_warm_tint_desc">Fügt einen sanften Bernsteinton hinzu, um blaues Blendlicht zu reduzieren</string>
+    <string name="settings_dim">Nachtdimmung</string>
+    <string name="settings_dim_desc">Senkt die Gesamthelligkeit, ohne Systemeinstellungen zu ändern</string>
+    <string name="settings_dim_value">%1$d%%</string>
+    <string name="settings_language">Sprache</string>
+    <string name="settings_language_desc">Wähle die App-Sprache. Arabisch stellt die gesamte Oberfläche auf Rechts-nach-links um.</string>
+    <string name="language_english">English</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_arabic">العربية</string>
+    <string name="settings_gestures">Gesten &amp; Taschenmodus</string>
+    <string name="settings_debounce">Bestätigungsverzögerung</string>
+    <string name="settings_debounce_value">%1$d ms</string>
+    <string name="settings_debounce_desc">Wartet %1$d ms, bevor eine Geste den Timer ändert. Erlaubter Bereich: 400–600 ms.</string>
+    <string name="settings_alerts">Abschluss-Alarme</string>
+    <string name="settings_photosensitivity">Blinken reduzieren (statisches Glühen)</string>
+    <string name="settings_photosensitivity_desc">Ersetzt den Bildschirmblitz durch ein ruhiges, statisches Randglühen.</string>
+    <string name="settings_photosensitivity_warning">Warnung: Pulsierendes Licht kann Menschen mit photosensitiver Epilepsie oder Migräne beeinträchtigen. Aktiviere dies, wenn du kein Blinken möchtest.</string>
+    <string name="settings_exit_lock_note">Beenden-Sperre &amp; Android-Kiosk-Grenzen</string>
+    <string name="settings_about">Über</string>
+    <string name="settings_about_version">CubePulse %1$s · Offline-First-MVP</string>
+    <string name="settings_about_privacy">Kein Konto, keine Werbung, keine Netzwerkberechtigung. Einstellungen, Aufgaben und Fortschritt bleiben auf diesem Gerät.</string>
+    <string name="settings_about_license">Open Source unter der MIT-Lizenz.</string>
+    <string name="settings_about_icon">Adaptives Icon mit Unterstützung für Android-13+-Themenicons (monochrom).</string>
+    <string name="settings_reset_stats">Sitzungsstatistik zurücksetzen</string>
+    <string name="settings_stats_reset_done">Sitzungsstatistik zurückgesetzt.</string>
+    <string name="settings_stats_section">Sitzungsstatistik</string>
+    <string name="stats_finished">Abgeschlossene Sitzungen</string>
+    <string name="stats_checked_off">Abgehakte Aufgaben</string>
+    <string name="version_label">v0.1.0-mvp</string>
+</resources>

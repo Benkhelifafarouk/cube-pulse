@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CubePulse</string>
+    <string name="app_tagline">مؤقّت المكعب والتركيز</string>
+
+    <!-- Theme switcher -->
+    <string name="theme_switcher_label">المظهر البصري</string>
+    <string name="theme_spectrum">حلقة الطيف</string>
+    <string name="theme_spectrum_short">الطيف</string>
+    <string name="theme_amber">العنبر البسيط</string>
+    <string name="theme_amber_short">العنبر</string>
+
+    <!-- Actions -->
+    <string name="action_back">رجوع</string>
+    <string name="action_open_settings">فتح الإعدادات</string>
+    <string name="action_start">ابدأ</string>
+    <string name="action_pause">إيقاف مؤقت</string>
+    <string name="action_resume">متابعة</string>
+    <string name="action_restart">إعادة البدء</string>
+    <string name="action_repeat">تكرار</string>
+    <string name="action_reset">إعادة ضبط</string>
+    <string name="action_undo">تراجع</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_done">تم</string>
+
+    <!-- Timer -->
+    <string name="timer_status_idle">جاهز</string>
+    <string name="timer_status_running">قيد التركيز</string>
+    <string name="timer_status_paused">متوقف مؤقتاً</string>
+    <string name="timer_status_completed">اكتمل</string>
+    <string name="timer_ready_hint">اختر مدة، ثم ابدأ عندما تكون مستعداً.</string>
+    <string name="timer_focusing_hint">واصل التركيز. اقلب الهاتف أو هزّه أو انقر نقراً مزدوجاً للتعديل.</string>
+    <string name="timer_paused_hint">متوقف مؤقتاً. تابع عندما تكون مستعداً.</string>
+    <string name="timer_completed_hint">انتهى الوقت. كرّر الجلسة أو احتفِ بإنجازك.</string>
+    <string name="badge_preset">إعداد مسبق %1$d د</string>
+    <string name="badge_double">×2 · %1$d د</string>
+    <string name="badge_custom">%1$d د</string>
+    <string name="preset_chip_label">%1$d د</string>
+    <string name="double_chip">×2</string>
+    <string name="double_chip_desc">مضاعفة المدة الحالية</string>
+    <string name="double_max_reached">وصلت بالفعل إلى الحد الأقصى 120 دقيقة.</string>
+    <string name="duration_changed_undo">تم ضبط المؤقّت على %1$s · التراجع متاح</string>
+    <string name="undo_restored">تمت استعادة المدة السابقة</string>
+    <string name="gesture_pending">جارٍ تأكيد الإيماءة…</string>
+    <string name="a11y_dial">قرص المؤقّت. انقر نقراً مزدوجاً للتبديل بين الإعدادات أو مضاعفة المدة.</string>
+
+    <!-- Gestures and Pocket mode -->
+    <string name="gestures_title">إيماءات المكعب</string>
+    <string name="gestures_subtitle">اقلِب الهاتف أو هزّه أو انقر نقراً مزدوجاً لتغيير المدة</string>
+    <string name="gesture_flip">قلب</string>
+    <string name="gesture_shake">هزّ</string>
+    <string name="gesture_double_tap">نقر مزدوج</string>
+    <string name="gesture_action_cycle">تبديل الإعدادات</string>
+    <string name="gesture_action_double">مضاعفة المدة ×2</string>
+    <string name="gesture_disabled">متوقف</string>
+    <string name="gesture_flip_desc">اقلب الهاتف بحيث يكون وجهه للأسفل</string>
+    <string name="gesture_shake_desc">هزّ الهاتف بقوة</string>
+    <string name="gesture_double_tap_desc">انقر نقراً مزدوجاً على القرص</string>
+    <string name="pocket_mode">وضع الجيب</string>
+    <string name="pocket_mode_desc">يمنع تفعيل إيماءات القلب والهزّ عن طريق الخطأ عندما يكون الهاتف مغطّى.</string>
+    <string name="pocket_mode_auto">تفعيل تلقائي عند بدء الجلسة</string>
+    <string name="pocket_mode_auto_desc">يشغّل وضع الجيب عند بدء جلسة تركيز جديدة.</string>
+    <string name="pocket_covered">مغطّى — إيماءات المستشعر متوقفة</string>
+    <string name="pocket_sensor_available">تم اكتشاف مستشعر القرب</string>
+    <string name="pocket_sensor_missing">لا يوجد مستشعر قرب — تبقى إيماءات المستشعر معطّلة أثناء تشغيل وضع الجيب</string>
+    <string name="sensor_gestures_unavailable">إيماءات المستشعر غير متاحة على هذا الجهاز.</string>
+
+    <!-- Focus session -->
+    <string name="focus_section_title">جلسة التركيز</string>
+    <string name="focus_task_label">اسم المهمة</string>
+    <string name="focus_task_placeholder">على ماذا تركّز؟</string>
+    <string name="focus_check_in">تأكيد الإنجاز</string>
+    <string name="focus_check_in_desc">يسأل «هل أنهيت المهمة؟» عند انتهاء الجلسة</string>
+    <string name="focus_exit_lock">قفل الخروج</string>
+    <string name="focus_exit_lock_desc">متوقف افتراضياً. اضغط مطولاً للخروج أثناء الجلسة النشطة.</string>
+    <string name="focus_exit_lock_on">قفل الخروج مفعّل. أكمل الجلسة أو اضغط مطولاً للخروج.</string>
+    <string name="focus_stats">مكتملة: %1$d · منجزة: %2$d</string>
+
+    <!-- Alerts -->
+    <string name="alert_mode_label">كيف ينبّهك CubePulse؟</string>
+    <string name="alert_sound">صوت</string>
+    <string name="alert_vibration">اهتزاز</string>
+    <string name="alert_flash">وميض الشاشة</string>
+    <string name="alert_sound_desc">نغمة مدمجة هادئة</string>
+    <string name="alert_vibration_desc">نمط اهتزاز واضح</string>
+    <string name="alert_flash_desc">نبض على حافة الشاشة، وليس ضوء الكاميرا أبداً</string>
+    <string name="alert_flash_note">تُستخدم طبقة عرض داخل التطبيق فقط. لا يطلب CubePulse صلاحيات الكاميرا أو الفلاش أبداً.</string>
+    <string name="alert_mode_selected_desc">التنبيه المحدد: %1$s</string>
+
+    <!-- Completion -->
+    <string name="completion_title">اكتملت الجلسة</string>
+    <string name="completion_title_task">«%1$s» اكتملت</string>
+    <string name="completion_checkin_question">هل أنهيت هذه المهمة؟</string>
+    <string name="completion_checkin_yes">نعم، أنجزتها</string>
+    <string name="completion_checkin_no">ليس بعد</string>
+    <string name="completion_checkin_yes_label">تم الإنجاز. عمل رائع.</string>
+    <string name="completion_checkin_no_label">لا بأس — كرّر الجلسة أو تابع.</string>
+    <string name="completion_repeat">تكرار الجلسة</string>
+    <string name="completion_breakdown">انتهى الوقت. تركيز رائع.</string>
+    <string name="screen_flash_dismiss">انقر للإغلاق</string>
+
+    <!-- Exit lock dialog -->
+    <string name="exit_lock_title">قفل الخروج مفعّل</string>
+    <string name="exit_lock_message">أكمل الجلسة لتحرير القفل، أو اضغط مطولاً على الزر أدناه للخروج. الضغط على زر الرجوع هو التأكيد الأول.</string>
+    <string name="exit_lock_hold_hint">اضغط مطولاً 1.5 ثانية للخروج</string>
+    <string name="exit_lock_holding">استمر بالضغط…</string>
+    <string name="exit_lock_kiosk_note">قفل الخروج مجرد عائق داخل التطبيق. للقفل على مستوى النظام استخدم تثبيت الشاشة في أندرويد (الإعدادات › الأمان › تثبيت الشاشة)؛ أما القفل الكامل لنمط الكشك فيتطلب وضع مالك الجهاز (Device Owner) / جهازاً مُداراً بالكامل.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_appearance">المظهر</string>
+    <string name="settings_theme">المظهر البصري</string>
+    <string name="settings_theme_spectrum_desc">قرص متعدد الألوان مقسّم على خلفية كحلية داكنة</string>
+    <string name="settings_theme_amber_desc">قرص أسود خالص بقوس عنبري يتلاشى</string>
+    <string name="settings_eye_comfort">راحة العين</string>
+    <string name="settings_warm_tint">تدرّج ليلي دافئ</string>
+    <string name="settings_warm_tint_desc">يضيف مسحة عنبرية لطيفة لتقليل الوهج الأزرق</string>
+    <string name="settings_dim">تعتيم ليلي</string>
+    <string name="settings_dim_desc">يخفض السطوع الإجمالي دون تغيير إعدادات النظام</string>
+    <string name="settings_dim_value">%1$d%%</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_language_desc">اختر لغة التطبيق. العربية تحوّل الواجهة بالكامل إلى الاتجاه من اليمين إلى اليسار.</string>
+    <string name="language_english">English</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_arabic">العربية</string>
+    <string name="settings_gestures">الإيماءات ووضع الجيب</string>
+    <string name="settings_debounce">مهلة التأكيد</string>
+    <string name="settings_debounce_value">%1$d مللي ثانية</string>
+    <string name="settings_debounce_desc">الانتظار %1$d مللي ثانية قبل أن تغيّر الإيماءة المؤقّت. النطاق المسموح: 400–600 مللي ثانية.</string>
+    <string name="settings_alerts">تنبيهات الانتهاء</string>
+    <string name="settings_photosensitivity">تقليل الوميض (توهّج ثابت)</string>
+    <string name="settings_photosensitivity_desc">يستبدل نبض وميض الشاشة بتوهّج هادئ ثابت على الحافة.</string>
+    <string name="settings_photosensitivity_warning">تحذير: قد يؤثر الضوء النابض على المصابين بالصرع الحسّي للضوء أو الصداع النصفي. فعّل هذا الخيار إذا كنت تفضّل عدم الوميض.</string>
+    <string name="settings_exit_lock_note">قفل الخروج وحدود الكشك في أندرويد</string>
+    <string name="settings_about">حول</string>
+    <string name="settings_about_version">CubePulse %1$s · نسخة أولية تعمل دون اتصال</string>
+    <string name="settings_about_privacy">لا حساب، لا إعلانات، ولا صلاحية شبكة. تبقى الإعدادات وأسماء المهام والتقدّم على هذا الجهاز.</string>
+    <string name="settings_about_license">مفتوح المصدر بموجب ترخيص MIT.</string>
+    <string name="settings_about_icon">أيقونة تكيّفية تدعم أيقونات الثيم في أندرويد 13+ (أحادية اللون).</string>
+    <string name="settings_reset_stats">إعادة ضبط إحصاءات الجلسات</string>
+    <string name="settings_stats_reset_done">تمت إعادة ضبط إحصاءات الجلسات.</string>
+    <string name="settings_stats_section">إحصاءات الجلسات</string>
+    <string name="stats_finished">جلسات مكتملة</string>
+    <string name="stats_checked_off">مهام منجزة</string>
+    <string name="version_label">v0.1.0-mvp</string>
+</resources>

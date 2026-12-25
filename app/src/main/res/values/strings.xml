@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CubePulse</string>
+    <string name="app_tagline">Cube timer &amp; focus</string>
+
+    <!-- Theme switcher -->
+    <string name="theme_switcher_label">Visual theme</string>
+    <string name="theme_spectrum">Spectrum Ring</string>
+    <string name="theme_spectrum_short">Spectrum</string>
+    <string name="theme_amber">Minimal Amber</string>
+    <string name="theme_amber_short">Amber</string>
+
+    <!-- Actions -->
+    <string name="action_back">Back</string>
+    <string name="action_open_settings">Open settings</string>
+    <string name="action_start">Start</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_restart">Restart</string>
+    <string name="action_repeat">Repeat</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_done">Done</string>
+
+    <!-- Timer -->
+    <string name="timer_status_idle">Ready</string>
+    <string name="timer_status_running">Focusing</string>
+    <string name="timer_status_paused">Paused</string>
+    <string name="timer_status_completed">Complete</string>
+    <string name="timer_ready_hint">Set a duration, then start when you are ready.</string>
+    <string name="timer_focusing_hint">Stay with it. Flip, shake or double-tap to adjust.</string>
+    <string name="timer_paused_hint">Paused. Resume when you are ready.</string>
+    <string name="timer_completed_hint">Time is up. Repeat the session or take the win.</string>
+    <string name="badge_preset">Preset %1$d min</string>
+    <string name="badge_double">×2 · %1$d min</string>
+    <string name="badge_custom">%1$d min</string>
+    <string name="preset_chip_label">%1$d min</string>
+    <string name="double_chip">×2</string>
+    <string name="double_chip_desc">Double the current duration</string>
+    <string name="double_max_reached">Already at the 120 minute maximum.</string>
+    <string name="duration_changed_undo">Timer set to %1$s · Undo available</string>
+    <string name="undo_restored">Previous duration restored</string>
+    <string name="gesture_pending">Confirming gesture…</string>
+    <string name="a11y_dial">Timer dial. Double-tap to cycle or double the duration.</string>
+
+    <!-- Gestures and Pocket mode -->
+    <string name="gestures_title">Cube gestures</string>
+    <string name="gestures_subtitle">Flip, shake or double-tap to change duration</string>
+    <string name="gesture_flip">Flip</string>
+    <string name="gesture_shake">Shake</string>
+    <string name="gesture_double_tap">Double-tap</string>
+    <string name="gesture_action_cycle">Cycle presets</string>
+    <string name="gesture_action_double">×2 duration</string>
+    <string name="gesture_disabled">Off</string>
+    <string name="gesture_flip_desc">Turn the phone face down</string>
+    <string name="gesture_shake_desc">Shake the phone briskly</string>
+    <string name="gesture_double_tap_desc">Double-tap the dial</string>
+    <string name="pocket_mode">Pocket mode</string>
+    <string name="pocket_mode_desc">Suppresses accidental flip and shake triggers while the phone is covered.</string>
+    <string name="pocket_mode_auto">Auto-enable at session start</string>
+    <string name="pocket_mode_auto_desc">Turns Pocket mode on when a new focus session starts.</string>
+    <string name="pocket_covered">Covered — sensor gestures paused</string>
+    <string name="pocket_sensor_available">Proximity sensor detected</string>
+    <string name="pocket_sensor_missing">No proximity sensor — sensor gestures stay off while Pocket mode is on</string>
+    <string name="sensor_gestures_unavailable">Sensor gestures unavailable on this device.</string>
+
+    <!-- Focus session -->
+    <string name="focus_section_title">Focus session</string>
+    <string name="focus_task_label">Task label</string>
+    <string name="focus_task_placeholder">What are you focusing on?</string>
+    <string name="focus_check_in">Completion check-in</string>
+    <string name="focus_check_in_desc">Ask “Did you finish?” when the session ends</string>
+    <string name="focus_exit_lock">Exit lock</string>
+    <string name="focus_exit_lock_desc">Off by default. Hold to exit while a session is active.</string>
+    <string name="focus_exit_lock_on">Exit lock is on. Finish the session or hold to exit.</string>
+    <string name="focus_stats">Finished: %1$d · Checked off: %2$d</string>
+
+    <!-- Alerts -->
+    <string name="alert_mode_label">How should CubePulse alert you?</string>
+    <string name="alert_sound">Sound</string>
+    <string name="alert_vibration">Vibration</string>
+    <string name="alert_flash">Screen flash</string>
+    <string name="alert_sound_desc">Soft built-in chime</string>
+    <string name="alert_vibration_desc">Clean haptic pattern</string>
+    <string name="alert_flash_desc">Screen-edge pulse, never the camera light</string>
+    <string name="alert_flash_note">Uses an in-app overlay only. CubePulse never requests camera or flashlight access.</string>
+    <string name="alert_mode_selected_desc">Selected alert: %1$s</string>
+
+    <!-- Completion -->
+    <string name="completion_title">Session complete</string>
+    <string name="completion_title_task">“%1$s” complete</string>
+    <string name="completion_checkin_question">Did you finish this task?</string>
+    <string name="completion_checkin_yes">Yes, done</string>
+    <string name="completion_checkin_no">Not yet</string>
+    <string name="completion_checkin_yes_label">Checked off. Nice work.</string>
+    <string name="completion_checkin_no_label">No problem — repeat it or move on.</string>
+    <string name="completion_repeat">Repeat session</string>
+    <string name="completion_breakdown">Time is up. Great focus.</string>
+    <string name="screen_flash_dismiss">Tap to dismiss</string>
+
+    <!-- Exit lock dialog -->
+    <string name="exit_lock_title">Exit lock is active</string>
+    <string name="exit_lock_message">Finish the session to release the lock, or hold the button below to exit. Pressing Back is the first confirmation.</string>
+    <string name="exit_lock_hold_hint">Hold for 1.5 seconds to exit</string>
+    <string name="exit_lock_holding">Keep holding…</string>
+    <string name="exit_lock_kiosk_note">Exit lock is an in-app speed bump. For OS-level locking, use Android Screen Pinning (Settings › Security › Screen pinning); true kiosk lockdown needs Device Owner / fully managed device mode.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Visual theme</string>
+    <string name="settings_theme_spectrum_desc">Multi-color segmented dial on deep navy</string>
+    <string name="settings_theme_amber_desc">Pure black dial with a depleting amber arc</string>
+    <string name="settings_eye_comfort">Eye comfort</string>
+    <string name="settings_warm_tint">Warm night tint</string>
+    <string name="settings_warm_tint_desc">Adds a gentle amber cast to reduce blue glare</string>
+    <string name="settings_dim">Night dimming</string>
+    <string name="settings_dim_desc">Lowers overall brightness without changing system settings</string>
+    <string name="settings_dim_value">%1$d%%</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_desc">Choose the app language. Arabic switches the whole interface to right-to-left.</string>
+    <string name="language_english">English</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_arabic">العربية</string>
+    <string name="settings_gestures">Gestures &amp; Pocket mode</string>
+    <string name="settings_debounce">Confirmation delay</string>
+    <string name="settings_debounce_value">%1$d ms</string>
+    <string name="settings_debounce_desc">Wait %1$d ms before a gesture changes the timer. Allowed range: 400–600 ms.</string>
+    <string name="settings_alerts">Completion alerts</string>
+    <string name="settings_photosensitivity">Reduce flashing (static glow)</string>
+    <string name="settings_photosensitivity_desc">Replaces the Screen-Flash pulse with a calm static edge glow.</string>
+    <string name="settings_photosensitivity_warning">Warning: pulsing light may affect people with photosensitive epilepsy or migraine. Turn this on if you prefer no flashing.</string>
+    <string name="settings_exit_lock_note">Exit lock &amp; Android kiosk limits</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_version">CubePulse %1$s · offline-first MVP</string>
+    <string name="settings_about_privacy">No account, no ads, no network permission. Settings, task labels and progress stay on this device.</string>
+    <string name="settings_about_license">Open source under the MIT License.</string>
+    <string name="settings_about_icon">Adaptive icon with Android 13+ themed (monochrome) support.</string>
+    <string name="settings_reset_stats">Reset session stats</string>
+    <string name="settings_stats_reset_done">Session stats reset.</string>
+    <string name="settings_stats_section">Session stats</string>
+    <string name="stats_finished">Sessions finished</string>
+    <string name="stats_checked_off">Tasks checked off</string>
+    <string name="version_label">v0.1.0-mvp</string>
+</resources>
