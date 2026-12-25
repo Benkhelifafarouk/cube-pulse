@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">CubePulse</string>
+    <string name="app_name">CubeTimer</string>
     <string name="app_tagline">Würfel-Timer &amp; Fokus</string>
 
     <!-- Theme switcher -->
@@ -77,7 +77,7 @@
     <string name="focus_stats">Abgeschlossen: %1$d · Abgehakt: %2$d</string>
 
     <!-- Alerts -->
-    <string name="alert_mode_label">Wie soll CubePulse dich benachrichtigen?</string>
+    <string name="alert_mode_label">Wie soll CubeTimer dich benachrichtigen?</string>
     <string name="alert_sound">Ton</string>
     <string name="alert_vibration">Vibration</string>
     <string name="alert_flash">Bildschirmalarm</string>
@@ -133,7 +133,7 @@
     <string name="settings_photosensitivity_warning">Warnung: Helles oder pulsierendes Licht, besonders Rot/Blau, kann Anfälle oder Migräne auslösen. Bei Empfindlichkeit Dauerleuchten oder eine andere Alarmart wählen. Bei Unwohlsein sofort stoppen.</string>
     <string name="settings_exit_lock_note">Beenden-Sperre &amp; Android-Kiosk-Grenzen</string>
     <string name="settings_about">Über</string>
-    <string name="settings_about_version">CubePulse %1$s · Offline-First-MVP</string>
+    <string name="settings_about_version">CubeTimer %1$s · Offline-First-MVP</string>
     <string name="settings_about_privacy">Kein Konto, keine Werbung, keine Netzwerkberechtigung. Einstellungen, Aufgaben und Fortschritt bleiben auf diesem Gerät.</string>
     <string name="settings_about_license">Open Source unter der MIT-Lizenz.</string>
     <string name="settings_about_icon">Adaptives Icon mit Unterstützung für Android-13+-Themenicons (monochrom).</string>
@@ -142,7 +142,7 @@
     <string name="settings_stats_section">Sitzungsstatistik</string>
     <string name="stats_finished">Abgeschlossene Sitzungen</string>
     <string name="stats_checked_off">Abgehakte Aufgaben</string>
-    <string name="version_label">v0.1.1</string>
+    <string name="version_label">v0.1.2</string>
     <string name="screen_alert_title">BILDSCHIRMALARM</string>
     <string name="screen_alert_pulse_active">Vollbild-Puls · Leuchtender Rahmen</string>
     <string name="screen_alert_steady_active">Helles Dauerleuchten · Kein Puls</string>

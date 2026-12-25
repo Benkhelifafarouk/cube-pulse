@@ -76,6 +76,38 @@ class LocaleParityTest {
     }
 
     @Test
+    fun `CubeTimer branding and version are exact in every locale`() {
+        for (locale in listOf("values", "values-de", "values-ar")) {
+            val translated = strings(locale)
+            assertEquals("CubeTimer", translated.getValue("app_name"))
+            assertEquals("v0.1.2", translated.getValue("version_label"))
+            assertTrue(translated.getValue("settings_about_version").contains("CubeTimer"))
+            assertTrue(translated.getValue("alert_mode_label").contains("CubeTimer"))
+            assertFalse("Old branding in $locale", translated.values.any {
+                it.contains("CubePulse") || it.contains("Q Plus")
+            })
+        }
+    }
+
+    @Test
+    fun `branding keeps the upgrade package and launcher wiring`() {
+        val build = TestFiles.resolve("build.gradle.kts").readText()
+        assertTrue(build.contains("applicationId = \"com.cubepulse.app\""))
+        assertTrue(build.contains("namespace = \"com.cubepulse.app\""))
+        assertTrue(build.contains("versionCode = 3"))
+        assertTrue(build.contains("versionName = \"0.1.2\""))
+        val manifest = TestFiles.resolve("src/main/AndroidManifest.xml").readText()
+        assertTrue(manifest.contains("android:label=\"@string/app_name\""))
+        assertTrue(manifest.contains("android:icon=\"@mipmap/ic_launcher\""))
+        assertTrue(manifest.contains("android:roundIcon=\"@mipmap/ic_launcher_round\""))
+        for (icon in listOf("ic_launcher", "ic_launcher_round")) {
+            val adaptive = TestFiles.resolve("src/main/res/mipmap-anydpi-v33/$icon.xml").readText()
+            assertTrue(adaptive.contains("@drawable/ic_launcher_foreground"))
+            assertTrue(adaptive.contains("@drawable/ic_launcher_monochrome"))
+        }
+    }
+
+    @Test
     fun `locale config lists english german and arabic`() {
         val config = TestFiles.resolve("src/main/res/xml/locales_config.xml").readText()
         assertTrue(config.contains("android:name=\"en\""))

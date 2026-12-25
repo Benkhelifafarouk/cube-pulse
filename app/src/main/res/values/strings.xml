@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">CubePulse</string>
+    <string name="app_name">CubeTimer</string>
     <string name="app_tagline">Cube timer &amp; focus</string>
 
     <!-- Theme switcher -->
@@ -77,7 +77,7 @@
     <string name="focus_stats">Finished: %1$d · Checked off: %2$d</string>
 
     <!-- Alerts -->
-    <string name="alert_mode_label">How should CubePulse alert you?</string>
+    <string name="alert_mode_label">How should CubeTimer alert you?</string>
     <string name="alert_sound">Sound</string>
     <string name="alert_vibration">Vibration</string>
     <string name="alert_flash">Screen-Alert</string>
@@ -133,7 +133,7 @@
     <string name="settings_photosensitivity_warning">Warning: bright or pulsing light, especially Red/Blue, may trigger seizures or migraine. Choose Steady High-Glow or another alert mode if sensitive. Stop immediately if uncomfortable.</string>
     <string name="settings_exit_lock_note">Exit lock &amp; Android kiosk limits</string>
     <string name="settings_about">About</string>
-    <string name="settings_about_version">CubePulse %1$s · offline-first MVP</string>
+    <string name="settings_about_version">CubeTimer %1$s · offline-first MVP</string>
     <string name="settings_about_privacy">No account, no ads, no network permission. Settings, task labels and progress stay on this device.</string>
     <string name="settings_about_license">Open source under the MIT License.</string>
     <string name="settings_about_icon">Adaptive icon with Android 13+ themed (monochrome) support.</string>
@@ -142,7 +142,7 @@
     <string name="settings_stats_section">Session stats</string>
     <string name="stats_finished">Sessions finished</string>
     <string name="stats_checked_off">Tasks checked off</string>
-    <string name="version_label">v0.1.1</string>
+    <string name="version_label">v0.1.2</string>
     <string name="screen_alert_title">SCREEN ALERT</string>
     <string name="screen_alert_pulse_active">Full-screen pulse · Glowing frame</string>
     <string name="screen_alert_steady_active">Steady High-Glow · No pulse</string>
