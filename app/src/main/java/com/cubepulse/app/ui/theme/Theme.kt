@@ -15,6 +15,12 @@ object CubePalette {
     val TextPrimary = Color(0xFFF5F7FA)
     val TextMuted = Color(0xFF9AA8BC)
 
+    /**
+     * CUBE TIMER brand accent, sampled from the v0.1.3 launcher artwork.
+     * Used for the "TIMER" half of the wordmark lockup.
+     */
+    val BrandCyan = Color(0xFF4ED9F0)
+
     // Spectrum Ring
     val SpectrumBackground = Color(0xFF05070B)
     val SpectrumBackgroundTop = Color(0xFF08111E)

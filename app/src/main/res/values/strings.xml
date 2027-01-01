@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">CubeTimer</string>
+    <string name="brand_cube">CUBE</string>
+    <string name="brand_timer">TIMER</string>
+    <string name="brand_full">CUBE TIMER</string>
     <string name="app_tagline">Cube timer &amp; focus</string>
 
     <!-- Theme switcher -->
@@ -136,13 +139,13 @@
     <string name="settings_about_version">CubeTimer %1$s · offline-first MVP</string>
     <string name="settings_about_privacy">No account, no ads, no network permission. Settings, task labels and progress stay on this device.</string>
     <string name="settings_about_license">Open source under the MIT License.</string>
-    <string name="settings_about_icon">Adaptive icon with Android 13+ themed (monochrome) support.</string>
+    <string name="settings_about_icon">CUBE TIMER dial artwork: metallic bezel, segmented spectrum ticks and an LCD 25:00 readout. Adaptive icon with Android 13+ themed (monochrome) support.</string>
     <string name="settings_reset_stats">Reset session stats</string>
     <string name="settings_stats_reset_done">Session stats reset.</string>
     <string name="settings_stats_section">Session stats</string>
     <string name="stats_finished">Sessions finished</string>
     <string name="stats_checked_off">Tasks checked off</string>
-    <string name="version_label">v0.1.2</string>
+    <string name="version_label">v0.1.3</string>
     <string name="screen_alert_title">SCREEN ALERT</string>
     <string name="screen_alert_pulse_active">Full-screen pulse · Glowing frame</string>
     <string name="screen_alert_steady_active">Steady High-Glow · No pulse</string>

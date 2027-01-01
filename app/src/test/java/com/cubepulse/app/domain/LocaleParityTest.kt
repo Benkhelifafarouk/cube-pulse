@@ -80,7 +80,7 @@ class LocaleParityTest {
         for (locale in listOf("values", "values-de", "values-ar")) {
             val translated = strings(locale)
             assertEquals("CubeTimer", translated.getValue("app_name"))
-            assertEquals("v0.1.2", translated.getValue("version_label"))
+            assertEquals("v0.1.3", translated.getValue("version_label"))
             assertTrue(translated.getValue("settings_about_version").contains("CubeTimer"))
             assertTrue(translated.getValue("alert_mode_label").contains("CubeTimer"))
             assertFalse("Old branding in $locale", translated.values.any {
@@ -94,8 +94,8 @@ class LocaleParityTest {
         val build = TestFiles.resolve("build.gradle.kts").readText()
         assertTrue(build.contains("applicationId = \"com.cubepulse.app\""))
         assertTrue(build.contains("namespace = \"com.cubepulse.app\""))
-        assertTrue(build.contains("versionCode = 3"))
-        assertTrue(build.contains("versionName = \"0.1.2\""))
+        assertTrue(build.contains("versionCode = 4"))
+        assertTrue(build.contains("versionName = \"0.1.3\""))
         val manifest = TestFiles.resolve("src/main/AndroidManifest.xml").readText()
         assertTrue(manifest.contains("android:label=\"@string/app_name\""))
         assertTrue(manifest.contains("android:icon=\"@mipmap/ic_launcher\""))

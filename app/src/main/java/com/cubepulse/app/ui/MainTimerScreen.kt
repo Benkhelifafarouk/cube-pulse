@@ -96,6 +96,7 @@ import com.cubepulse.app.domain.GestureType
 import com.cubepulse.app.domain.TimerDuration
 import com.cubepulse.app.domain.TimerStatus
 import com.cubepulse.app.domain.VisualTheme
+import com.cubepulse.app.ui.components.CubeTimerWordmark
 import com.cubepulse.app.ui.components.DialStatus
 import com.cubepulse.app.ui.components.SectionCard
 import com.cubepulse.app.ui.components.SettingIconBox
@@ -197,11 +198,7 @@ fun MainTimerScreen(
                 )
                 Spacer(Modifier.width(2.dp))
                 Column(modifier = Modifier.weight(1f)) {
-                    Text(
-                        text = stringResource(R.string.app_name),
-                        style = MaterialTheme.typography.headlineSmall,
-                        color = MaterialTheme.colorScheme.onBackground
-                    )
+                    CubeTimerWordmark(fontSize = 23.sp)
                     Text(
                         text = stringResource(R.string.app_tagline),
                         style = MaterialTheme.typography.bodySmall,

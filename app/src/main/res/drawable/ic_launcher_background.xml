@@ -1,18 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    CUBE TIMER launcher background (v0.1.3).
+
+    Matte dark-charcoal squircle. The gradient is deliberately subtle so the
+    icon stays legible once the launcher applies its own mask, and so the
+    foreground artwork keeps a clean silhouette at 48 dp launcher sizes.
+-->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+
+    <!-- Base charcoal plate -->
     <path android:pathData="M0,0h108v108h-108z">
         <aapt:attr name="android:fillColor">
             <gradient
-                android:centerX="54"
-                android:centerY="54"
-                android:endColor="#05070C"
-                android:gradientRadius="64"
-                android:startColor="#172A42"
+                android:centerX="34"
+                android:centerY="26"
+                android:endColor="#141A21"
+                android:gradientRadius="96"
+                android:startColor="#3B434C"
                 android:type="radial" />
         </aapt:attr>
     </path>

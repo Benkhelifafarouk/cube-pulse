@@ -2,48 +2,49 @@
 
 **A cube-inspired gesture timer and focus-session app — offline-first, permission-light, and built with Kotlin + Jetpack Compose + Material 3.**
 
-[![Version](https://img.shields.io/badge/version-v0.1.2-38BDF8?style=flat-square)](https://github.com/Benkhelifafarouk/cube-pulse/releases/tag/v0.1.2)
+[![Version](https://img.shields.io/badge/version-v0.1.3-38BDF8?style=flat-square)](https://github.com/Benkhelifafarouk/cube-pulse/releases/tag/v0.1.3)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Compose](https://img.shields.io/badge/Jetpack%20Compose-BOM%202024.09.03-4285F4?style=flat-square)](https://developer.android.com/jetpack/compose)
 [![Android](https://img.shields.io/badge/Android-8.0%2B%20(API%2026–34)-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com/)
 [![License](https://img.shields.io/badge/license-MIT-FFB020?style=flat-square)](LICENSE)
 
-![CubeTimer — Spectrum Ring and Minimal Amber themes](docs/preview.png)
+![CUBE TIMER — Spectrum Ring and Minimal Amber themes](docs/preview.png)
 
 > The image above is a pixel-faithful design preview of the two timer themes. The actual UI is built entirely in Compose and scales the dial and readout to the available width.
 
 ---
 
-## Download v0.1.2
+## Download v0.1.3
 
 | Asset | Direct link |
 |---|---|
-| **APK** (debug-signed MVP build, Android 8.0+) | [`cube-pulse-v0.1.2.apk`](https://github.com/Benkhelifafarouk/cube-pulse/releases/download/v0.1.2/cube-pulse-v0.1.2.apk) |
-| **SHA-256 checksum** | [`cube-pulse-v0.1.2.apk.sha256`](https://github.com/Benkhelifafarouk/cube-pulse/releases/download/v0.1.2/cube-pulse-v0.1.2.apk.sha256) |
+| **APK** (debug-signed MVP build, Android 8.0+) | [`cube-pulse-v0.1.3.apk`](https://github.com/Benkhelifafarouk/cube-pulse/releases/download/v0.1.3/cube-pulse-v0.1.3.apk) |
+| **SHA-256 checksum** | [`cube-pulse-v0.1.3.apk.sha256`](https://github.com/Benkhelifafarouk/cube-pulse/releases/download/v0.1.3/cube-pulse-v0.1.3.apk.sha256) |
 
 The APK is signed with the standard Android debug key so it can be sideloaded directly. Enable *Install unknown apps* for your file manager/browser, then open the APK. It is not a Play Store release.
 
 ### Branding & in-place upgrade continuity
 
-**CubeTimer** is the exact display name in English, German and Arabic in v0.1.2. This is a branding/label-only update on top of `0d2c09e` / v0.1.1; the timer, sensors, Screen-Alert and settings behavior are unchanged.
+**CUBE TIMER** is the new launcher and in-app brand mark in v0.1.3, shown as `CUBE` in white with `TIMER` in the brand cyan. This is a **new launcher-icon and brand release** on top of `4436053` / v0.1.2; the timer, sensors, Screen-Alert and settings behavior are unchanged.
 
 - **Repository:** remains `Benkhelifafarouk/cube-pulse` (no repository rename).
 - **Application ID / namespace:** remains `com.cubepulse.app`; internal Kotlin class names and persisted settings keys stay unchanged to avoid unnecessary migration.
-- **Version:** `0.1.2`, version code **3** (v0.1.1 was version code 2).
-- **Signing:** the published APK uses the same existing debug signing certificate as v0.1.1, checked with `apksigner`. Certificate SHA-256: `2f6f8a0b5819b9a771aa29bd64782991aa410c179be99fcccc1199d3209fd08d`. Install over the previous official APK without uninstalling to retain local settings, task label and session statistics. A build signed with another key cannot replace it.
-- **Artwork / license:** existing cube/ring adaptive, round and monochrome resources and the MIT license are preserved byte-for-byte.
+- **Version:** `0.1.3`, version code **4** (v0.1.2 was version code 3).
+- **Signing:** the published APK uses the same existing debug signing certificate as v0.1.1 and v0.1.2, checked with `apksigner`. Certificate SHA-256: `2f6f8a0b5819b9a771aa29bd64782991aa410c179be99fcccc1199d3209fd08d`. Install over the previous official APK without uninstalling to retain local settings, task label and session statistics. A build signed with another key cannot replace it.
+- **Artwork:** the launcher artwork is **replaced**. The matte charcoal squircle, hexagonal cube contour, metallic-rimmed dial, 20-segment spectrum tick ring and the LCD `25:00` readout with `MIN` sub-label are all new VectorDrawable assets. The Android 13+ monochrome themed-icon layer is redrawn to match.
+- **License:** MIT is preserved unchanged.
 
 Verify the download before installing:
 
 ```bash
 # macOS / Linux — keep the .sha256 file beside the APK
-sha256sum -c cube-pulse-v0.1.2.apk.sha256
+sha256sum -c cube-pulse-v0.1.3.apk.sha256
 ```
 
 ```powershell
 # Windows PowerShell
-Get-FileHash .\cube-pulse-v0.1.2.apk -Algorithm SHA256
-# Compare with the value inside cube-pulse-v0.1.2.apk.sha256
+Get-FileHash .\cube-pulse-v0.1.3.apk -Algorithm SHA256
+# Compare with the value inside cube-pulse-v0.1.3.apk.sha256
 ```
 
 **Privacy at a glance:** no account, no ads, no analytics, no network access. The APK requests only `VIBRATE` (a normal install-time permission) for the optional completion haptic. There is **no** `INTERNET`, `CAMERA`, or `FLASHLIGHT` permission.
@@ -73,13 +74,16 @@ Switch themes live from the main timer screen or from **Settings**. Both themes 
 
 ### App icon
 
-<img src="docs/icon.png" alt="CubeTimer adaptive icon, round mask, monochrome themed icon and small-size previews" width="820" />
+<img src="docs/icon.png" alt="CUBE TIMER adaptive icon, round mask, monochrome themed icon and small-size previews" width="820" />
 
-- Adaptive `ic_launcher` and `ic_launcher_round` (API 26+).
-- Isometric cube silhouette with subtle duration ticks (`10 / 25 / 60` rhythm, no cluttered numerals) framing a four-segment dial.
+- Adaptive `ic_launcher` and `ic_launcher_round` (API 26+), drawn as pure VectorDrawable so it stays sharp at every launcher size.
+- **Matte dark-charcoal squircle** background with a subtle **hexagonal cube contour** framing the dial.
+- **Metallic-rimmed circular dial** with a specular sweep on the upper left.
+- **20 segmented spectrum ticks** — amber, green, cyan and coral — sweeping clockwise around the dial.
+- Central **LCD-style `25:00` readout** in seven-segment glyphs with a small `MIN` sub-label.
 - Android 13+ **monochrome** layer for themed icons (`mipmap-anydpi-v33`), tinted by the launcher.
-- Designed to stay legible down to 48 px.
-- The cube/ring foreground, background, round mask and monochrome artwork are unchanged from v0.1.1. Android renders **CubeTimer** beneath the launcher icon using `@string/app_name`; text is not baked into the icon. The main screen and About labels use the same localized resource, and the brand preview places the new name below the preserved artwork.
+- Designed to stay legible down to 48 px without clipping or blur.
+- Android renders **CubeTimer** beneath the launcher icon using `@string/app_name`; the wordmark is not baked into the icon. Inside the app, the main screen and the About card show the `CUBE TIMER` lockup (`CUBE` white, `TIMER` cyan) next to the new artwork.
 
 ---
 
@@ -116,7 +120,7 @@ Choose one alert mode on the main screen or in Settings:
 | **Vibration** | Clean waveform (`130 / 90 / 130 / 90 / 260 ms`) with amplitude shaping where supported | Respects system silent mode; uses the normal `VIBRATE` permission |
 | **Screen-Alert** | Bold opaque full-screen pulse and a 20 dp glowing edge frame | **Never uses the camera flashlight.** No camera or flashlight permission is requested. |
 
-### High-visibility Screen-Alert — introduced in v0.1.1, unchanged in v0.1.2
+### High-visibility Screen-Alert — introduced in v0.1.1, unchanged in v0.1.3
 
 Open **Settings → Alerts** and select **Screen-Alert**:
 
@@ -141,7 +145,7 @@ Open **Settings → Alerts** and select **Screen-Alert**:
 
 ## Verification
 
-The CubeTimer branding release retains all v0.1.1 behavior and was verified with the following commands:
+The CUBE TIMER icon release retains all v0.1.2 behavior and was verified with the following commands:
 
 ```bash
 ./gradlew :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
@@ -149,8 +153,8 @@ The CubeTimer branding release retains all v0.1.1 behavior and was verified with
 
 | Check | Result |
 |---|---|
-| `:app:testDebugUnitTest` | **97 tests, 0 failures, 0 errors** |
-| `:app:lintDebug` | **0 issues** (no errors, no warnings) |
+| `:app:testDebugUnitTest` | **110 tests, 0 failures, 0 errors** |
+| `:app:lintDebug` | **No issues found** (no errors, no warnings) |
 | `:app:assembleDebug` | **BUILD SUCCESSFUL** — `app/build/outputs/apk/debug/app-debug.apk` |
 
 ### What the unit tests cover
@@ -162,6 +166,7 @@ The CubeTimer branding release retains all v0.1.1 behavior and was verified with
 - **Exit Lock** — off by default, active only while running/paused, toggle/reset behavior, 1.5-second hold math, completion releases the lock, repeat re-arms the session toggle.
 - **Alerts** — one channel per mode; repeating pattern rise/hold/fall and cycle boundaries; Red/Blue cycling; bounded brightness; steady and system-animation-off fallbacks; timeout boundaries, unlimited timeout and invalid-value fallback; exact brightness/keep-awake restoration, repeated begin, idempotent restore and background/resume re-capture; storage keys and manifest permission guards.
 - **Localization parity & branding** — exact key and placeholder parity for `en` / `de` / `ar`, non-blank translations, Arabic script check, locale config and RTL manifest flags, language tag fallback; exact CubeTimer name/version in all locales and unchanged package/launcher wiring.
+- **Launcher artwork** — the adaptive icon declares all three layers (background, foreground, monochrome); the v26 and v33 wrappers wire the right layers; the charcoal squircle, hexagonal cube contour, metallic bezel, all 20 spectrum ticks (5 per colour) and the LCD `25:00` readout plus `MIN` letterforms are present; the artwork stays inside the adaptive-icon safe zone; the monochrome layer is a single-colour silhouette carrying the full tick ring; the `CUBE TIMER` wordmark is present in all three locales and wired into the About screen.
 - **Focus session rules** — task title sanitizing/limiting, check-in gating, check-in results.
 
 ### Build locally
@@ -210,6 +215,7 @@ app/src/main/java/com/cubepulse/app/
     ├── SensorGestureEffects.kt      Lifecycle-aware accelerometer/proximity bridge
     ├── components/TimerDial.kt      Custom Canvas dials for both themes
     ├── components/Common.kt         Theme background, cards, toggle rows, mini theme previews
+    ├── components/CubeTimerWordmark.kt  CUBE (white) + TIMER (cyan) brand lockup
     └── theme/Theme.kt               Spectrum + Amber Material 3 color schemes and typography
 ```
 
@@ -226,6 +232,11 @@ app/src/main/java/com/cubepulse/app/
 cube-pulse/
 ├── app/                             Android application module
 ├── docs/                            Design previews (preview.png, icon.png) and their HTML sources
+├── tools/                           Launcher-icon generators and renderers
+│   ├── generate_launcher_icons.py   Emits the adaptive + monochrome VectorDrawable assets
+│   ├── render_vector.py             Rasterizes the VectorDrawables to PNG for visual review
+│   ├── export_icon_svg.py           Exports the artwork as SVG for the HTML previews
+│   └── compose_icon_banner.py       Builds the docs/icon.png banner from the rendered layers
 ├── gradle/wrapper/                  Gradle 8.7 wrapper
 ├── build.gradle.kts                 AGP 8.5.2, Kotlin 2.0.21, Compose plugin
 ├── settings.gradle.kts
@@ -233,9 +244,24 @@ cube-pulse/
 └── README.md
 ```
 
+### Regenerating the launcher artwork
+
+The icon assets are generated, not hand-edited. After changing the reference
+measurements in `tools/generate_launcher_icons.py`:
+
+```bash
+python tools/generate_launcher_icons.py                 # -> app/src/main/res/drawable/*.xml
+python tools/render_vector.py app/src/main/res preview   # -> preview/*.png (visual check)
+python tools/export_icon_svg.py                         # -> docs/cube-timer-icon*.svg
+python tools/compose_icon_banner.py preview docs/icon.png
+```
+
+`LauncherIconTest` asserts the generated geometry, so a broken regeneration
+fails the build rather than shipping a malformed icon.
+
 ---
 
-## Scope notes for v0.1.2
+## Scope notes for v0.1.3
 
 - This is a **Phase 1 MVP**. There is no cloud sync, account, widget, Wear OS app, or Play Store listing.
 - The timer runs against a monotonic clock while the app process is alive; a running timer is not restored after the process is killed by the system (settings, task label and stats are persisted).

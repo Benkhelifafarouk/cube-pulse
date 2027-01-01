@@ -83,6 +83,7 @@ import com.cubepulse.app.domain.GestureType
 import com.cubepulse.app.domain.ScreenAlertColor
 import com.cubepulse.app.domain.ScreenAlertPattern
 import com.cubepulse.app.domain.VisualTheme
+import com.cubepulse.app.ui.components.CubeTimerWordmark
 import com.cubepulse.app.ui.components.MiniThemePreview
 import com.cubepulse.app.ui.components.SectionCard
 import com.cubepulse.app.ui.components.SettingIconBox
@@ -861,13 +862,14 @@ private fun AboutSection() {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Image(
                 painter = painterResource(R.drawable.ic_launcher_foreground),
-                contentDescription = null,
+                contentDescription = stringResource(R.string.brand_full),
                 modifier = Modifier
                     .size(58.dp)
                     .graphicsLayer(scaleX = 1.22f, scaleY = 1.22f)
             )
             Spacer(Modifier.width(8.dp))
             Column(modifier = Modifier.weight(1f)) {
+                CubeTimerWordmark(fontSize = 18.sp)
                 Text(
                     text = stringResource(
                         R.string.settings_about_version,
